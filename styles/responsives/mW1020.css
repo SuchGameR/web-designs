@@ -1,0 +1,22 @@
+@media screen and (min-width: 1020px) {
+    header {
+        height: 120px;
+    }
+    
+    header nav {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        
+    }
+
+    header nav li {
+        height: 100%;
+    }
+
+    .clip {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+}

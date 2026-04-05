@@ -1,0 +1,19 @@
+section {
+    padding: 40px 18px;
+
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 35px;
+    display: flex;
+    flex-direction: column;
+
+    /* background-color: red; */
+}
+
+section h2 {
+    font-size: 28px;
+    margin: 0;
+    margin-bottom: 18px;
+}

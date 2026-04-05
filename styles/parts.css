@@ -1,0 +1,10 @@
+/* Parts */
+@import url("./init.css");
+@import url("./sections/common/section.css");
+@import url("./sections/widget-top/welcome-title.css");
+@import url("./sections/widget-top/designby-credit.css");
+@import url("./sections/widget-top/widget-container.css");
+
+@import url("./responsives/mW800.css");
+@import url("./responsives/mW850.css");
+@import url("./responsives/mW1020.css");
